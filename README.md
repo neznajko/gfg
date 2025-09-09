@@ -117,6 +117,7 @@
 - ***occured.cpp[*** prefix sum **]** *beautiful problem*
 - ***PalPartition.cc[*** dp, bfs **]** *min cut pal partition*
 - ***reverse_groups.cc[*** 2 pointa **]** *reverse in groups of size k*
+- ***Majority_Element.cpp[*** Hashing **]** *nof elements > n/ 3 freq*
 
 ### java/
 - maxSubArr.java
